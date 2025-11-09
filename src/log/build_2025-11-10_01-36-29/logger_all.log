@@ -1,0 +1,112 @@
+[0.236s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'my_image_subscriber']
+[0.236s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['my_image_subscriber'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7eaf7f771390>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7eaf7f770d90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7eaf7f770d90>>)
+[3.996s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[3.996s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[3.996s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[3.996s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[3.996s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[3.996s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[3.996s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/daniil/colcon_ws/src'
+[3.996s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[3.996s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[3.996s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[3.996s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[3.996s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[3.997s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[3.997s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[3.997s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[3.997s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[4.006s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[4.006s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(my_image_subscriber) by extensions ['ignore', 'ignore_ament_install']
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(my_image_subscriber) by extension 'ignore'
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(my_image_subscriber) by extension 'ignore_ament_install'
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(my_image_subscriber) by extensions ['colcon_pkg']
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(my_image_subscriber) by extension 'colcon_pkg'
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(my_image_subscriber) by extensions ['colcon_meta']
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(my_image_subscriber) by extension 'colcon_meta'
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(my_image_subscriber) by extensions ['ros']
+[4.007s] Level 1:colcon.colcon_core.package_identification:_identify(my_image_subscriber) by extension 'ros'
+[4.043s] DEBUG:colcon.colcon_core.package_identification:Package 'my_image_subscriber' with type 'ros.ament_python' and name 'my_image_subscriber'
+[4.043s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[4.043s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[4.043s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[4.043s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[4.043s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[4.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[4.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[4.187s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 274 installed packages in /opt/ros/humble
+[4.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[4.255s] Level 5:colcon.colcon_core.verb:set package 'my_image_subscriber' build argument 'cmake_args' from command line to 'None'
+[4.255s] Level 5:colcon.colcon_core.verb:set package 'my_image_subscriber' build argument 'cmake_target' from command line to 'None'
+[4.255s] Level 5:colcon.colcon_core.verb:set package 'my_image_subscriber' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[4.255s] Level 5:colcon.colcon_core.verb:set package 'my_image_subscriber' build argument 'cmake_clean_cache' from command line to 'False'
+[4.255s] Level 5:colcon.colcon_core.verb:set package 'my_image_subscriber' build argument 'cmake_clean_first' from command line to 'False'
+[4.255s] Level 5:colcon.colcon_core.verb:set package 'my_image_subscriber' build argument 'cmake_force_configure' from command line to 'False'
+[4.255s] Level 5:colcon.colcon_core.verb:set package 'my_image_subscriber' build argument 'ament_cmake_args' from command line to 'None'
+[4.255s] Level 5:colcon.colcon_core.verb:set package 'my_image_subscriber' build argument 'catkin_cmake_args' from command line to 'None'
+[4.255s] Level 5:colcon.colcon_core.verb:set package 'my_image_subscriber' build argument 'catkin_skip_building_tests' from command line to 'False'
+[4.255s] DEBUG:colcon.colcon_core.verb:Building package 'my_image_subscriber' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/daniil/colcon_ws/src/build/my_image_subscriber', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/daniil/colcon_ws/src/install/my_image_subscriber', 'merge_install': False, 'path': '/home/daniil/colcon_ws/src/my_image_subscriber', 'symlink_install': False, 'test_result_base': None}
+[4.256s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[4.257s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[4.257s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/daniil/colcon_ws/src/my_image_subscriber' with build type 'ament_python'
+[4.257s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_image_subscriber', 'ament_prefix_path')
+[4.261s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[4.261s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/hook/ament_prefix_path.ps1'
+[4.273s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/hook/ament_prefix_path.dsv'
+[4.278s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/hook/ament_prefix_path.sh'
+[4.279s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.279s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.546s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/daniil/colcon_ws/src/my_image_subscriber'
+[4.546s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.546s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.797s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/daniil/colcon_ws/src/my_image_subscriber': PYTHONPATH=/home/daniil/colcon_ws/src/build/my_image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/my_image_subscriber build --build-base /home/daniil/colcon_ws/src/build/my_image_subscriber/build install --record /home/daniil/colcon_ws/src/build/my_image_subscriber/install.log --single-version-externally-managed install_data
+[6.095s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/daniil/colcon_ws/src/my_image_subscriber' returned '0': PYTHONPATH=/home/daniil/colcon_ws/src/build/my_image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/my_image_subscriber build --build-base /home/daniil/colcon_ws/src/build/my_image_subscriber/build install --record /home/daniil/colcon_ws/src/build/my_image_subscriber/install.log --single-version-externally-managed install_data
+[6.139s] Level 1:colcon.colcon_core.environment:checking '/home/daniil/colcon_ws/src/install/my_image_subscriber' for CMake module files
+[6.139s] Level 1:colcon.colcon_core.environment:checking '/home/daniil/colcon_ws/src/install/my_image_subscriber' for CMake config files
+[6.140s] Level 1:colcon.colcon_core.environment:checking '/home/daniil/colcon_ws/src/install/my_image_subscriber/lib'
+[6.140s] Level 1:colcon.colcon_core.environment:checking '/home/daniil/colcon_ws/src/install/my_image_subscriber/bin'
+[6.140s] Level 1:colcon.colcon_core.environment:checking '/home/daniil/colcon_ws/src/install/my_image_subscriber/lib/pkgconfig/my_image_subscriber.pc'
+[6.140s] Level 1:colcon.colcon_core.environment:checking '/home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages'
+[6.140s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_image_subscriber', 'pythonpath')
+[6.141s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/hook/pythonpath.ps1'
+[6.141s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/hook/pythonpath.dsv'
+[6.141s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/hook/pythonpath.sh'
+[6.142s] Level 1:colcon.colcon_core.environment:checking '/home/daniil/colcon_ws/src/install/my_image_subscriber/bin'
+[6.142s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_image_subscriber)
+[6.142s] INFO:colcon.colcon_core.shell:Creating package script '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/package.ps1'
+[6.165s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/package.dsv'
+[6.170s] INFO:colcon.colcon_core.shell:Creating package script '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/package.sh'
+[6.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/package.bash'
+[6.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber/package.zsh'
+[6.189s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/daniil/colcon_ws/src/install/my_image_subscriber/share/colcon-core/packages/my_image_subscriber)
+[6.189s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[6.189s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[6.189s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[6.189s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[6.195s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[6.195s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[6.195s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[6.853s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[6.853s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daniil/colcon_ws/src/install/local_setup.ps1'
+[6.899s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/daniil/colcon_ws/src/install/_local_setup_util_ps1.py'
+[6.930s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daniil/colcon_ws/src/install/setup.ps1'
+[6.950s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daniil/colcon_ws/src/install/local_setup.sh'
+[6.987s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/daniil/colcon_ws/src/install/_local_setup_util_sh.py'
+[6.988s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daniil/colcon_ws/src/install/setup.sh'
+[7.003s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daniil/colcon_ws/src/install/local_setup.bash'
+[7.029s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daniil/colcon_ws/src/install/setup.bash'
+[7.045s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daniil/colcon_ws/src/install/local_setup.zsh'
+[7.062s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daniil/colcon_ws/src/install/setup.zsh'

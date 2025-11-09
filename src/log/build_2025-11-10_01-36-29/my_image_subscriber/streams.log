@@ -1,0 +1,37 @@
+[1.539s] Invoking command in '/home/daniil/colcon_ws/src/my_image_subscriber': PYTHONPATH=/home/daniil/colcon_ws/src/build/my_image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/my_image_subscriber build --build-base /home/daniil/colcon_ws/src/build/my_image_subscriber/build install --record /home/daniil/colcon_ws/src/build/my_image_subscriber/install.log --single-version-externally-managed install_data
+[1.782s] running egg_info
+[1.782s] creating ../build/my_image_subscriber/my_image_subscriber.egg-info
+[1.783s] writing ../build/my_image_subscriber/my_image_subscriber.egg-info/PKG-INFO
+[1.783s] writing dependency_links to ../build/my_image_subscriber/my_image_subscriber.egg-info/dependency_links.txt
+[1.783s] writing entry points to ../build/my_image_subscriber/my_image_subscriber.egg-info/entry_points.txt
+[1.784s] writing requirements to ../build/my_image_subscriber/my_image_subscriber.egg-info/requires.txt
+[1.784s] writing top-level names to ../build/my_image_subscriber/my_image_subscriber.egg-info/top_level.txt
+[1.795s] writing manifest file '../build/my_image_subscriber/my_image_subscriber.egg-info/SOURCES.txt'
+[1.796s] reading manifest file '../build/my_image_subscriber/my_image_subscriber.egg-info/SOURCES.txt'
+[1.797s] writing manifest file '../build/my_image_subscriber/my_image_subscriber.egg-info/SOURCES.txt'
+[1.797s] running build
+[1.797s] running build_py
+[1.797s] creating /home/daniil/colcon_ws/src/build/my_image_subscriber/build
+[1.797s] creating /home/daniil/colcon_ws/src/build/my_image_subscriber/build/lib
+[1.797s] creating /home/daniil/colcon_ws/src/build/my_image_subscriber/build/lib/my_image_subscriber
+[1.797s] copying my_image_subscriber/image_subscriber.py -> /home/daniil/colcon_ws/src/build/my_image_subscriber/build/lib/my_image_subscriber
+[1.797s] copying my_image_subscriber/__init__.py -> /home/daniil/colcon_ws/src/build/my_image_subscriber/build/lib/my_image_subscriber
+[1.797s] running install
+[1.798s] running install_lib
+[1.798s] creating /home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages/my_image_subscriber
+[1.798s] copying /home/daniil/colcon_ws/src/build/my_image_subscriber/build/lib/my_image_subscriber/image_subscriber.py -> /home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages/my_image_subscriber
+[1.798s] copying /home/daniil/colcon_ws/src/build/my_image_subscriber/build/lib/my_image_subscriber/__init__.py -> /home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages/my_image_subscriber
+[1.799s] byte-compiling /home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages/my_image_subscriber/image_subscriber.py to image_subscriber.cpython-310.pyc
+[1.799s] byte-compiling /home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages/my_image_subscriber/__init__.py to __init__.cpython-310.pyc
+[1.799s] running install_data
+[1.799s] creating /home/daniil/colcon_ws/src/install/my_image_subscriber/share/ament_index
+[1.799s] creating /home/daniil/colcon_ws/src/install/my_image_subscriber/share/ament_index/resource_index
+[1.799s] creating /home/daniil/colcon_ws/src/install/my_image_subscriber/share/ament_index/resource_index/packages
+[1.799s] copying resource/my_image_subscriber -> /home/daniil/colcon_ws/src/install/my_image_subscriber/share/ament_index/resource_index/packages
+[1.799s] copying package.xml -> /home/daniil/colcon_ws/src/install/my_image_subscriber/share/my_image_subscriber
+[1.800s] running install_egg_info
+[1.801s] Copying ../build/my_image_subscriber/my_image_subscriber.egg-info to /home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages/my_image_subscriber-0.0.0-py3.10.egg-info
+[1.801s] running install_scripts
+[1.817s] Installing image_subscriber script to /home/daniil/colcon_ws/src/install/my_image_subscriber/lib/my_image_subscriber
+[1.818s] writing list of installed files to '/home/daniil/colcon_ws/src/build/my_image_subscriber/install.log'
+[1.838s] Invoked command in '/home/daniil/colcon_ws/src/my_image_subscriber' returned '0': PYTHONPATH=/home/daniil/colcon_ws/src/build/my_image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daniil/colcon_ws/src/install/my_image_subscriber/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/my_image_subscriber build --build-base /home/daniil/colcon_ws/src/build/my_image_subscriber/build install --record /home/daniil/colcon_ws/src/build/my_image_subscriber/install.log --single-version-externally-managed install_data
